@@ -1,4 +1,4 @@
-
+#NEWLINE
 # Linux Health Monitor
 import argparse
 import system_checks as s
