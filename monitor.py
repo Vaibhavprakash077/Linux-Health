@@ -37,6 +37,12 @@ if args.all:
 
     if args.service:
         s.check_service(args.service)
-#NEWLINE
-#HI
+
+HI
+
+HI
+HI
+
+
+HI
 HI
